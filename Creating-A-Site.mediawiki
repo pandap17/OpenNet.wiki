@@ -1,0 +1,31 @@
+== Creating an OpenNet Site ==
+
+To create a site on the OpenNet, follow these steps:
+
+# Fork this repository to your GitHub account.
+# Create a new folder in the ''/sites/'' directory of your forked repository. This folder will serve as the main directory for your site.
+# Name your site. It can be anything, but it needs an extension, like .com or .net. Extensions too can be anything, just don't make them slurs or anything, or have them be too long.
+# Add your website's HTML, CSS, and any other necessary files to the folder you created.
+# In the main directory of your site, create a file named ''creator.txt'' [[Creator.txt|to provide information about the creator and permissions for editing the website.]] Format the file as follows:
+
+<code>Created by (your github username)
+
+Allowed editors:
+
+(Github Name 1)
+
+(Github Name 2)
+
+(Additional info here)</code>
+
+This information is [[Creator.txt|ABSOLUTELY REQUIRED]] to ensure your site doesn't become stolen, or to ensure you have the proper permissions to edit your site.
+
+# Optionally, you can include an ''info.txt'' file in your main site folder to provide basic information about your site that search engines can use to describe it.
+
+# Once your site is ready, submit a pull request to have it added to the OpenNet.
+
+Before submitting your site, please ensure that the changes only affect your site and do not modify other sites unless you have permission as the creator.
+
+The OpenNet is an open-source and completely free platform. There are no domain registrars or costs involved. Creating a site is totally free and only requires a GitHub account and a pull request.
+
+We look forward to seeing your creations on the OpenNet!
