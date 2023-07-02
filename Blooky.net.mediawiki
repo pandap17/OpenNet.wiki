@@ -1,0 +1,35 @@
+= Blooky.net =
+
+Site Modification Status: Open
+
+Blooky.net is a website on the OpenNet that was anonymously created and added to the OpenNet repository by PandaP17 on June 26, 2023. It serves as a platform for sharing music files with other Blooky.net and OpenNet users. The website's creator.txt file explicitly states that anyone can upload music or make enhancements to the site, fostering a collaborative and open environment for music enthusiasts.
+
+== History ==
+
+Blooky.net was established on June 26, 2023, making it a relatively early addition to the OpenNet landscape. While the site's creator remains anonymous, PandaP17 added the site's files and folders.
+
+The primary goal behind the creation of Blooky.net was to provide a dedicated space for users to share music files seamlessly. By eliminating the need for user accounts, Blooky.net ensures a user-friendly experience where visitors can download music directly without any barriers or sign-up processes.
+
+== Features ==
+
+=== Music Sharing ===
+
+At its core, Blooky.net is a platform designed for music enthusiasts to share their favorite tracks. The website encourages contributions from anyone interested, as stated in the creator.txt file. Users are invited to submit pull requests, adding their own music to the /music/ directory within the site's folder structure. This open approach fosters a diverse collection of music, encompassing a wide range of genres and styles.
+
+=== Direct Downloads ===
+
+Blooky.net eliminates unnecessary complexities by allowing visitors to download music files directly. Without the need for user accounts, visitors can simply navigate the site, explore the available music, and download their desired tracks with ease. This streamlined process ensures a hassle-free experience, enabling users to quickly access the music they desire.
+
+=== Collaborative Development ===
+
+As an open project, Blooky.net actively encourages enhancements and contributions from its users. The creator.txt file explicitly states that anyone can make improvements to the site. This collaborative nature allows for ongoing development and refinement of Blooky.net, ensuring its evolution as a vibrant platform for music sharing on the OpenNet.
+
+== Origin of the Name "Blooky.net" ==
+
+The name "Blooky.net" is derived from the character Napstablook, who appears in the popular video game Undertale. Napstablook is a ghost-like character known for their melancholic and introverted nature. The naming inspiration for Napstablook, in turn, can be traced back to the file-sharing service Napster.
+
+Napster was a groundbreaking peer-to-peer file-sharing platform that gained significant popularity in the late 1990s and early 2000s. It allowed users to share and download music files, revolutionizing the way people accessed and shared music online. Napster's influence and cultural impact extended beyond its technical achievements, making it an iconic name in the digital realm.
+
+Undertale, a critically acclaimed indie game developed by Toby Fox, pays homage to various cultural references, including Napster. Napstablook, a character within the game, takes its name from Napster, with an added twist to match the game's unique style.
+
+Drawing inspiration from Napstablook's name, the creator(s) of Blooky.net chose a similar moniker to pay tribute to the concept of file sharing in the digital landscape. The name "Blooky.net" serves as a homage to the origins and impact of Napster.
