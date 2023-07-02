@@ -8,14 +8,12 @@ To create a site on the OpenNet, follow these steps:
 # Add your website's HTML, CSS, and any other necessary files to the folder you created.
 # In the main directory of your site, create a file named ''creator.txt'' [[Creator.txt|to provide information about the creator and permissions for editing the website.]] Format the file as follows:
 
-<code>Created by (your github username)
+<code>
+Created by (your github username)
 
 Allowed editors:
-
 (Github Name 1)
-
-(Github Name 2)
-
+(Github Name 2, etc)
 (Additional info here)</code>
 
 This information is [[Creator.txt|ABSOLUTELY REQUIRED]] to ensure your site doesn't become stolen, or to ensure you have the proper permissions to edit your site.
