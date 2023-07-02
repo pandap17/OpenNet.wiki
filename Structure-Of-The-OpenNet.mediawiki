@@ -1,0 +1,20 @@
+== Underlying Structure of the OpenNet ==
+
+The OpenNet is built on top of GitHub, utilizing its infrastructure and services to provide a collaborative and decentralized platform for website hosting. Here's a brief overview of how things work behind the scenes:
+
+# All sites on the OpenNet are stored in the ''/sites/'' folder in the main repository directory.
+# Each site is represented by a separate folder containing the necessary HTML, CSS, and other files.
+# Users can create their sites by forking the OpenNet repository to their GitHub account and adding their site's folder to the ''/sites/'' directory.
+# Users must create a <code>creator.txt</code> file in the root directory of their site folder - the <code>creator.txt</code> file acts as an "identifier", and explicitly states who has permission or who does not have permission (by GitHub usernames) to modify the site.
+# Changes to sites are made through pull requests, which allow users to propose modifications or additions to existing sites.
+# When a pull request is submitted, it undergoes a review process by the repository maintainers, ensuring that changes adhere to the guidelines and do not interfere with other sites (unless authorized).
+# Once approved, the changes are merged into the main repository, making the updated site accessible on the OpenNet.
+
+== Accessing the OpenNet with Different Browsers ==
+
+The OpenNet is designed to be accessible from various browsers, enabling users to browse and interact with the hosted sites. Here's how different browsers access the OpenNet:
+
+# Traditional web browsers like Chrome, Firefox, and Safari can access the OpenNet by navigating to the OpenNet's GitHub repository. Users can explore the available sites' code and structure by browsing the contents of the ''/sites/'' directory.
+# Temprano, a specialized browser, utilizes GitHub's HTMLPreview service to provide a more streamlined browsing experience on the OpenNet. It leverages the service's ability to render HTML and CSS files, allowing users to view OpenNet sites without the need to navigate through GitHub's file structure.
+
+By accommodating traditional web browsers and providing a dedicated browser like Temprano, the OpenNet aims to make site access and exploration as convenient as possible for its users.
