@@ -22,7 +22,7 @@ This information is [[Creator.txt|ABSOLUTELY REQUIRED]] to ensure your site does
 
 # Once your site is ready, submit a pull request to have it added to the OpenNet.
 
-Before submitting your site, please ensure that the changes only affect your site and do not modify other sites unless you have permission as the creator.
+Before submitting your site, please ensure that the changes only affect your site and do not modify other sites unless you have permission in the <code>creator.txt</code>.
 
 The OpenNet is an open-source and completely free platform. There are no domain registrars or costs involved. Creating a site is totally free and only requires a GitHub account and a pull request.
 
