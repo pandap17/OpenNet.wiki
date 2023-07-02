@@ -1,0 +1,21 @@
+== Welcome to the OpenNet wiki! ==
+This wiki aims to provide documentation for all useful components of the OpenNet, including details on how it's structured, useful programs, history of the OpenNet, how to contribute, and info about sites.
+
+=== Creating A Site: A Guide ===
+To create a site, you can follow these documents in order, as they will provide all the needed information for starting your site.
+
+[[Site Modification Status]]
+
+[[Creating A Site]]
+
+[[Creator.txt]]
+
+=== Site Info ===
+This section aims to provide info about certain OpenNet sites.
+
+[[Blooky.net]]
+
+=== Structure Of The OpenNet ===
+This section aims to provide helpful info about the structure of the OpenNet, including information about how things function behind the scenes and other info.
+
+[[Structure Of The OpenNet]]
